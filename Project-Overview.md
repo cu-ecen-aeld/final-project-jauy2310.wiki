@@ -38,9 +38,9 @@ This project will only likely use code from my own aesdsocket server from earlie
 
 ## Source Code Organization
 
-The Buildroot repository will be hosted at https://github.com/cu-ecen-aeld/final-project-jauy2310.
+The Buildroot repository will be hosted at [this Buildroot Repository](https://github.com/cu-ecen-aeld/final-project-jauy2310).
 
-The LED driver kernel module, command-and-control userspace application, and other projects will be stored in a different repository. I request 1 additional repository for these project components.
+The LED driver kernel module and command-and-control (C2) application will be hosted at [this Modules Repository](https://github.com/jauy2310/final-project-jauy2310-modules).
 
 ## Schedule Page
 
