@@ -13,6 +13,6 @@
 |Sprint 1|✔️|[Set up Buildroot Environment](https://github.com/jauy2310/final-project-jauy2310-modules/issues/1)|
 |Sprint 1|✔️|[Add BR2 External Package to Buildroot Environment](https://github.com/jauy2310/final-project-jauy2310-modules/issues/2)|
 |Sprint 2|✔️|[Create Structs](https://github.com/jauy2310/final-project-jauy2310-modules/issues/3)|
-|Sprint 2|➕|[Implement GPIO Kernel Module](https://github.com/jauy2310/final-project-jauy2310-modules/issues/4)|
-|Sprint 2|🔴|[Implement PWM Kernel Module](https://github.com/jauy2310/final-project-jauy2310-modules/issues/5)|
+|Sprint 2|➕|[Implement GPIO Module](https://github.com/jauy2310/final-project-jauy2310-modules/issues/4)|
+|Sprint 2|🔴|[Implement Pulse Generation Module](https://github.com/jauy2310/final-project-jauy2310-modules/issues/5)|
 |Sprint 3|❌|[Create Command-Control Application (C2)](https://github.com/jauy2310/final-project-jauy2310-modules/issues/6)|
