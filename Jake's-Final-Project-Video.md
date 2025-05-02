@@ -18,3 +18,8 @@ This page provides an overview of Jake's contribution to the AESD final project.
 - Writing a kernel module from scratch
 - Learning how to use buildroot to build a minimal Linux distro
 - Working directly with hardware peripherals and how they interact with an operating system
+
+# Future Work
+- Finish debugging the timing issues (hopefully with the help of an oscope/signal analyzer)
+- Add a text-based user interface (ncurses-based) to call write() and ioctl() on the driver's /dev interface
+- Implement ioctl() and write() command-control functionality to control the LED patters
